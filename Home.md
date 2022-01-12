@@ -1,7 +1,9 @@
 # Welcome to the SOEN390 wiki!
 The list below are tutorials for new comers to the React+JavaScript world.
 
-
+## What you need for the project:
+- Node JS [here](https://nodejs.org/en/). Select the LTS (long term support) version.
+- VSCode [here](https://code.visualstudio.com/download). Check out the suggested plugin list I wrote below.
 
 ## **Optional Videos**
 
