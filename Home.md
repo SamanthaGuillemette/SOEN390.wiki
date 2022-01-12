@@ -15,7 +15,7 @@ The list below are tutorials for new comers to the React+JavaScript world.
 | [3 min] npm                         | Basic explanation of npm (a package manager)                                                                 | [Watch](https://www.youtube.com/watch?v=pa4dc480Apo)                                         | Learn it LATER |
 | Basic JS                            | A very basic JavaScript refresher tutorial. I suggest do 1.5x speed. Or SKIP if you already know the basics. | [Watch](https://www.youtube.com/watch?v=W6NZfCO5SIk)                                         | Learn it NOW   |
 | [20 min] JavaScript arrow functions | Pretty important concept. This syntax may be un-comfortable to look at but it's very popular.                | [Watch](https://www.youtube.com/watch?v=thXp0_py9X4)                                         | Learn it NOW   |
-| [2 min] JavaScript modules          | What are those "export" & "import" in JavaScript                                                             | [Watch](https://www.youtube.com/watch?v=qgRUr-YUk1Q)                                         | Learn it NOW   |
+| [2 min] JavaScript modules          | What are those "export" & "import" in JavaScript                                                             | [Watch](https://www.youtube.com/watch?v=qgRUr-YUk1Q)                                         | Learn it LATER   |
 
 ## **Must-see Videos**
 
