@@ -8,4 +8,6 @@ This meeting will be carry out by the end of each project mile stone (Sprint).
 
 ## What went well
 
-## What could have gone better
+## What could have done better
+
+## Actions / Improvements
