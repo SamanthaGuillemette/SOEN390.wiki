@@ -1,0 +1,31 @@
+Welcome to the Meeting minutes page! This page stores general information about our project meeting.
+
+**Date**: Jan 11, 2022
+<br />
+**Meeting time**: 6:50PM
+
+## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Hoda Nourbakhsh
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
+
+
+## Topic discussed:
+- Everyone's programming background.
+- Technology stack for our project.
+- Decide between web app / mobile app / PWA.
+- Pick a leader.
+- Briefly discussed some main features.
+- Testing framework & state management library.
+
+## Plan for next meeting:
+- Everyone finishes (most) React tutorials.
+- Read through the product requirements.
+
+### ===> Next meeting: Saturday Jan 15, 2021 (possibly) 
