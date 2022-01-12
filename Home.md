@@ -33,7 +33,7 @@ The list below are tutorials for new comers to the React+JavaScript world.
 
 <br />
 
-## Reduce your code headache (Recommended VSCode plugins)
+## Reduce your code headache (VSCode plugins)
 
 - **ESLint** - A static code analyzer. It helps you to find potential problems while typing.
 - **Prettier** - Automatic code formatter. No need to worry about "code standards" anymore.
