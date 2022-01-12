@@ -37,7 +37,7 @@ The list below are tutorials for new comers to the React+JavaScript world.
 
 - **ESLint** - A static code analyzer. It helps you to find potential problems while typing.
 - **Prettier** - Automatic code formatter. No need to worry about "code standards" anymore.
-- **GitLens** — Commit to Github without fear (visually).
+- **GitLens** — Commit to Github (visually) without fear.
 - **Auto Rename Tag** - Automacitally rename tags when you edit them.
 - **CSS Peek** - Peek at the CSS by hovering on class name (without opening the file).
 - **JavaScript (ES6) code snippets** - Code snippets for ES6.
