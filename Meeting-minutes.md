@@ -1,5 +1,6 @@
 Welcome to the Meeting minutes page! This page stores general information about our project meeting.
 
+# MEETING 1
 **Date**: Jan 11, 2022
 <br />
 **Meeting time**: 6:50PM
