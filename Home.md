@@ -34,3 +34,7 @@ The list below are tutorials for new comers to the React+JavaScript world.
 - **CSS Peek** - Peek at the CSS by hovering on class name (without opening the file).
 - **JavaScript (ES6) code snippets** - Code snippets for ES6.
 - **Path Intellisense** - Show available files as you type the path.
+- **Tabnine** - You know what it is :)
+
+## Bonus - God level HTML tip - Learn Emmet:
+This is a built-in VSCode feature. Enable it & save your time. [Watch](https://www.youtube.com/watch?v=ZtyMdRzvi0w)
