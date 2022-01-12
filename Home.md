@@ -1,4 +1,7 @@
-Welcome to the SOEN390 wiki!
+# Welcome to the SOEN390 wiki!
+The list below are tutorials for new comers to the React+JavaScript world.
+
+
 
 ## **Optional Videos**
 
