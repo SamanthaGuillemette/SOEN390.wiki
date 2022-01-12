@@ -2,10 +2,14 @@
 
 The list below are tutorials for new comers to the React+JavaScript world.
 
+<br />
+
 ## What you need for the project:
 
 - Node JS [here](https://nodejs.org/en/). Select the LTS (long term support) version.
 - VSCode [here](https://code.visualstudio.com/download). Check out the suggested plugin list I wrote below.
+
+<br />
 
 ## Optional Videos
 
@@ -18,12 +22,16 @@ The list below are tutorials for new comers to the React+JavaScript world.
 | [1.5 min] JavaScript promise        | For those who come from a multi-threaded language or new to JS, watch this                                   | [Watch](https://www.youtube.com/watch?v=RvYYCGs45L4)                                         | Learn it NOW   |
 | [1.5 min] JavaScript modules        | What are those "export" & "import" in JavaScript                                                             | [Watch](https://www.youtube.com/watch?v=qgRUr-YUk1Q)                                         | Learn it NOW   |
 
+<br />
+
 ## Must-see Videos
 
 | **Videos**            | **Description**                                                                          | **Link**                                                                                             | **Suggestion** |
 | --------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | -------------- |
 | React - What & Why    | Fundamental idea of React in 4 minutes                                                   | [Watch](https://www.youtube.com/watch?v=N3AkSS5hXMA)                                                 | Learn it NOW   |
 | The main React course | This is the shortest modern React course using functional component. Highly recommended! | [Watch](https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1) | Learn it NOW   |
+
+<br />
 
 ## Reduce your code headache (Recommended VSCode plugins)
 
@@ -35,6 +43,8 @@ The list below are tutorials for new comers to the React+JavaScript world.
 - **JavaScript (ES6) code snippets** - Code snippets for ES6.
 - **Path Intellisense** - Show available files as you type the path.
 - **Tabnine** - You know what it is :)
+
+<br />
 
 ## Bonus - God level HTML tip - Learn Emmet:
 This is a built-in VSCode feature. Enable it & save your time. [Watch](https://www.youtube.com/watch?v=ZtyMdRzvi0w)
