@@ -38,6 +38,14 @@ Welcome to the Meeting minutes page! This page stores general information about 
 **Meeting time**: 2:00PM
 
 ## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
 
 
 ## Topic discussed:
