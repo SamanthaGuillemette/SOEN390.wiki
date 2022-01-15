@@ -30,3 +30,25 @@ Welcome to the Meeting minutes page! This page stores general information about 
 - Read through the product requirements.
 
 ### ===> Next meeting: Saturday Jan 15, 2021 (possibly) 
+
+
+# MEETING 2
+**Date**: Jan 15, 2022
+<br />
+**Meeting time**: 2:00PM
+
+## Attendees:
+
+
+## Topic discussed:
+- Regular Scrum / Standup.
+- Walk-though our UI libraries
+- Grooming / refinement.
+- How to use Project board in details.
+- Software architecture with centralized state storage.
+- Software testing plan / Acceptance criteria.
+
+## Plan for next meeting:
+- 
+
+### ===> Next meeting: Saturday Jan 15, 2021
