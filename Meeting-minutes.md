@@ -42,7 +42,7 @@ Welcome to the Meeting minutes page! This page stores general information about 
 
 ## Topic discussed:
 - Regular Scrum / Standup.
-- Walk-though our UI libraries
+- Walk-though our UI libraries.
 - Grooming / refinement.
 - How to use Project board in details.
 - Software architecture with centralized state storage.
@@ -51,4 +51,4 @@ Welcome to the Meeting minutes page! This page stores general information about 
 ## Plan for next meeting:
 - 
 
-### ===> Next meeting: Saturday Jan 15, 2021
+### ===> Next meeting: Tuesday Jan 18, 2022 (right after TA meeting)
