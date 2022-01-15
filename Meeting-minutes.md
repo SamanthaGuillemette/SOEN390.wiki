@@ -57,6 +57,7 @@ Welcome to the Meeting minutes page! This page stores general information about 
 - Software testing plan / Acceptance criteria.
 
 ## Plan for next meeting:
-- 
+- Get started with the Sprint 1's tasks
+- Assign ourselves to the desired tasks
 
 ### ===> Next meeting: Tuesday Jan 18, 2022 (right after TA meeting)
