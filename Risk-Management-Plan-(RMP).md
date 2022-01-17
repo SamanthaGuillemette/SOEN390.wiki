@@ -22,8 +22,8 @@ The identification of risks is an important part of the project management proce
 | ID | Risk Description | Owner |
 | ------ | ---------------- | ------|
 | 1 | Patient data accessible by anyone | Developers, System Admins |
-| 2 | User's unable to log in |  |
-| 3 | Patient's can alter another patient's data |  |
+| 2 | User is unable to log in |  |
+| 3 | Patient can alter another patient's data |  |
 | 4 | Application crashes unexpectedly |  |
 | 5 | User unable to update their status | |
 
