@@ -28,8 +28,8 @@ The identification of risks is an important part of the project management proce
 | 5 | User unable to update their status | [MarwaKhalid](https://github.com/MarwaKhalid) |
 | 6 | Doctor isn't notified when patient changes status on the same day | [salehatrq](https://github.com/salehatrq)|
 | 7 | User Interface isn't intuitive | [SamanthaGuillemette](https://github.com/SamanthaGuillemette) |
-| 8 | | [hodansh](https://github.com/hodansh) |
-| 9 | | [Tushar Raval](https://github.com/tusharraval102) |
+| 8 | Not enough test coverage to identify bugs/issues | [hodansh](https://github.com/hodansh) |
+| 9 | Login Security is Weak | [Tushar Raval](https://github.com/tusharraval102) |
 | 10 | Inability to complete requirements/features by the deadline | Everyone |
 
 ## 2.3 RISK ANALYSIS
