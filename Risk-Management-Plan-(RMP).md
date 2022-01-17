@@ -11,6 +11,7 @@ The Risk Management Plan should be updated at each stage of the project life-cyc
 The project manager is responsible for developing and updating the project scope and schedule; communicating with stakeholders; maintaining the project in a manner that ensures a high-quality product in a timely manner. Nonetheless, it is important to identify all the risks that could possibly happen in the project so that they can be avoided. 
 
 ## 2.2 RISK IDENTIFICATION
+The identification of risks is an important part of the project management process. It helps in identifying all the possible risks that could occur during the project. The risk identification will include all the risks of the project.
 
 ## 2.3 RISK ANALYSIS
 
