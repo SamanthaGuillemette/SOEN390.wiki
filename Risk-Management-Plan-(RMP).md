@@ -1,3 +1,8 @@
+# Version History
+| Version # | Implemented by | Revision Date | Approved By | Approval Date | Reason |
+| --------- | -------------- | ------------- | ----------- | ------------- | ------ |
+| 1.0 | Laila Alhalabi, Marwa Khalid | 01/17/22 | - | - | Initial Draft of Risk Management Plan |
+
 # 1 INTRODUCTION
 Risk management is one of the most important aspect of any business. It is a process that is designed to identify and evaluate all possible risks and hazards that can affect an organization. The risk management process involves performing activities such as:
 - Identifying and analyzing risks
