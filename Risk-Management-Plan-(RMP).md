@@ -31,27 +31,25 @@ Risks that may affect this project include work-breakdown structure (WBS), deliv
 ### 2.3.1 QUALITATIVE RISK ANALYSIS
 The project manager will analyze the likelihood and impact of occurrence for each identified risk.
 Risks Probability:
-1) High Risk: If there is a greater than 70% chance that a risk can happen, it is considered high.
-2) Medium Risk: If there is between 30%-70% chance that a risk can happen, it is considered medium.
-3) Low Risk: If there is less than 30% chance that a risk can happen, it is considered low. 
+- High Risk: If there is a greater than 70% chance that a risk can happen, it is considered high.
+- Medium Risk: If there is between 30%-70% chance that a risk can happen, it is considered medium.
+- Low Risk: If there is less than 30% chance that a risk can happen, it is considered low. 
 
 ### 2.3.2 QUANTATIVE RISK ANALYSIS
 The qualitative risk analysis technique is used to examine risk occurrences that have been prioritized.
 
 ## 2.4 RISK RESPONSE PLANNING
 Each high risk will be allocated to a project team member for monitoring purposes, and they will be responsible for monitoring the risks that they are assigned.
-
-## 2.5 RISK MONITORING, CONTROLLING, AND REPORTING
 One of the following approaches will be used to handle each main risk:
 - Avoid: Avoiding the risk by avoiding the cause of this risk.
 - Mitigate: Mitigating risk by minimizing its impacts on the system.
 - Accept: Accepting the risk - nothing to be done. 
 - Transfer: Transferring the responsibility of monitoring and controlling a risk to a third party, such as buying an insurance.
--------------------------------------------------------------------------------------------------------------------
-# 3 TOOLS AND PRACTICES
 
+## 2.5 RISK MONITORING, CONTROLLING, AND REPORTING
+Throughout the project lifespan, the amount of risk will be measured, managed, and reported. The project team will keep a "Top 10 Risk List" that will be disclosed as part of the project status reporting procedure for this project.
 -------------------------------------------------------------------------------------------------------------------
-# 4 RMP TEMPLATE USED
+# 3 RMP TEMPLATE USED
 The following template was used for this plan:
 https://docs.google.com/document/d/12yd2K4aCAYRlRz-622xN3Ssqd2xNMF1VQ_HgYmacEBo/edit#
 
