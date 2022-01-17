@@ -21,8 +21,11 @@ Risks that may affect this project include work-breakdown structure (WBS), deliv
 
 ## 2.5 RISK MONITORING, CONTROLLING, AND REPORTING
 
+-------------------------------------------------------------------------------------------------------------------
 # 3 TOOLS AND PRACTICES
 
-Used the following template:
+-------------------------------------------------------------------------------------------------------------------
+# 4 RMP TEMPLATE USED
+The following template was used for this plan:
 https://docs.google.com/document/d/12yd2K4aCAYRlRz-622xN3Ssqd2xNMF1VQ_HgYmacEBo/edit#
 
