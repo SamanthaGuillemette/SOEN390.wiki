@@ -25,6 +25,7 @@ The identification of risks is an important part of the project management proce
 | 2 | User's unable to log in |  |
 | 3 | Patient's can alter another patient's data |  |
 | 4 | Application crashes unexpectedly |  |
+| 5 | User unable to update their status | |
 
 ## 2.3 RISK ANALYSIS
 In this section, we will identify the risks that are likely to affect the project and assess the possible outcomes.
