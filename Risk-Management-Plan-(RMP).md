@@ -27,8 +27,9 @@ The identification of risks is an important part of the project management proce
 | 4 | Application crashes unexpectedly | [QuangTran304](https://github.com/QuangTran304) |
 | 5 | User unable to update their status | [MarwaKhalid](https://github.com/MarwaKhalid) |
 | 6 | Doctor isn't notified when patient changes status on the same day | [salehatrq](https://github.com/salehatrq)|
-| 7 | |  |
-| 7 | |  |
+| 7 | | [SamanthaGuillemette](https://github.com/SamanthaGuillemette) |
+| 8 | | [hodansh](https://github.com/hodansh) |
+| 9 | | [Tushar Raval](https://github.com/tusharraval102) |
 | 10 | Inability to complete requirements/features by the deadline | Everyone |
 
 ## 2.3 RISK ANALYSIS
