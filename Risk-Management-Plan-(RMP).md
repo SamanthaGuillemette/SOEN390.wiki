@@ -29,9 +29,14 @@ In this section, we will identify the risks that are likely to affect the projec
 Risks that may affect this project include work-breakdown structure (WBS), deliverables and cost and effort assessments of the project.
 
 ### 2.3.1 QUALITATIVE RISK ANALYSIS
+The project manager will analyze the likelihood and impact of occurrence for each identified risk.
+Risks Probability:
 1) High Risk: If there is a greater than 70% chance that a risk can happen, it is considered high.
 2) Medium Risk: If there is between 30%-70% chance that a risk can happen, it is considered medium.
 3) Low Risk: If there is less than 30% chance that a risk can happen, it is considered low. 
+
+### 2.3.1 QUANTATIVE RISK ANALYSIS
+The qualitative risk analysis technique is used to examine risk occurrences that have been prioritized.
 
 ## 2.4 RISK RESPONSE PLANNING
 
