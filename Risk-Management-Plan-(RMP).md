@@ -1,5 +1,5 @@
 # 1 INTRODUCTION
-Risk management is one of the most important aspects of any business. It is a process that is designed to identify and evaluate all possible risks and hazards that can affect an organization. The risk management process is a systematic approach to identifying, analyzing, and responding to risks. 
+Risk management is one of the most important aspect of any business. It is a process that is designed to identify and evaluate all possible risks and hazards that can affect an organization. The risk management process is a systematic approach to identifying, analyzing, and responding to risks. 
 The risk management process involves performing activities such as:
 - Identifying and analyzing risks
 - Assessing the impact of risks on the project 
