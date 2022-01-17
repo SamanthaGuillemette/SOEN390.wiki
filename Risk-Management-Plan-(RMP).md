@@ -19,13 +19,13 @@ The project manager is responsible for developing and updating the project scope
 ## 2.2 RISK IDENTIFICATION
 The identification of risks is an important part of the project management process. It helps in identifying all the possible risks that could occur during the project. The risk identification will include all the risks of the project.
 
-| ID | Risk Description | Owner |
+| ID | Risk Description | Assignee |
 | ------ | ---------------- | ------|
-| 1 | Patient data accessible by anyone | Developers, System Admins |
-| 2 | User is unable to log in |  |
-| 3 | Patient can alter another patient's data |  |
-| 4 | Application crashes unexpectedly |  |
-| 5 | User unable to update their status | |
+| 1 | Patient data accessible by anyone | [AliZ786](https://github.com/AliZ786) |
+| 2 | User is unable to log in | [lailaalhalabi](https://github.com/lailaalhalabi) |
+| 3 | Patient can alter another patient's data | [smarkandu](https://github.com/smarkandu) |
+| 4 | Application crashes unexpectedly | [QuangTran304](https://github.com/QuangTran304) |
+| 5 | User unable to update their status | [MarwaKhalid](https://github.com/MarwaKhalid) |
 | 6 | Inability to complete requirements/features by the deadline | All parties |
 
 ## 2.3 RISK ANALYSIS
