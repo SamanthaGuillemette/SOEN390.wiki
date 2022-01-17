@@ -35,13 +35,18 @@ Risks Probability:
 2) Medium Risk: If there is between 30%-70% chance that a risk can happen, it is considered medium.
 3) Low Risk: If there is less than 30% chance that a risk can happen, it is considered low. 
 
-### 2.3.1 QUANTATIVE RISK ANALYSIS
+### 2.3.2 QUANTATIVE RISK ANALYSIS
 The qualitative risk analysis technique is used to examine risk occurrences that have been prioritized.
 
 ## 2.4 RISK RESPONSE PLANNING
+Each high risk will be allocated to a project team member for monitoring purposes, and they will be responsible for monitoring the risks that they are assigned.
 
 ## 2.5 RISK MONITORING, CONTROLLING, AND REPORTING
-
+One of the following approaches will be used to handle each main risk:
+- Avoid: Avoiding the risk by avoiding the cause of this risk.
+- Mitigate: Mitigating risk by minimizing its impacts on the system.
+- Accept: Accepting the risk - nothing to be done. 
+- Transfer: Transferring the responsibility of monitoring and controlling a risk to a third party, such as buying an insurance.
 -------------------------------------------------------------------------------------------------------------------
 # 3 TOOLS AND PRACTICES
 
