@@ -1,6 +1,5 @@
 # 1 INTRODUCTION
-Risk management is one of the most important aspect of any business. It is a process that is designed to identify and evaluate all possible risks and hazards that can affect an organization. The risk management process is a systematic approach to identifying, analyzing, and responding to risks. 
-The risk management process involves performing activities such as:
+Risk management is one of the most important aspect of any business. It is a process that is designed to identify and evaluate all possible risks and hazards that can affect an organization. The risk management process involves performing activities such as:
 - Identifying and analyzing risks
 - Assessing the impact of risks on the project 
 - Monitoring and controlling risks throughout the project lifecycle.
@@ -9,6 +8,7 @@ The Risk Management Plan should be updated at each stage of the project life-cyc
 # 2 RISK MANAGEMENT PROCEDURE
 
 ## 2.1 PROCESS
+The project manager is responsible for developing and updating the project scope and schedule; communicating with stakeholders; maintaining the project in a manner that ensures a high-quality product in a timely manner. Nonetheless, it is important to identify all the risks that could possibly happen in the project so that they can be avoided. 
 
 ## 2.2 RISK IDENTIFICATION
 
