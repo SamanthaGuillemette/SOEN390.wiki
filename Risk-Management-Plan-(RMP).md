@@ -4,6 +4,7 @@
 | 1.0 | Laila Alhalabi, Marwa Khalid | 01/17/22 | - | - | Initial Risk Management Plan Draft |
 
 # 1 INTRODUCTION
+## 1.1 PURPOSE OF THE RISK MANAGEMENT PLAN
 Risk management is one of the most important aspect of any business. It is a process that is designed to identify and evaluate all possible risks and hazards that can affect an organization. The risk management process involves performing activities such as:
 - Identifying and analyzing risks
 - Assessing the impact of risks on the project 
