@@ -47,6 +47,7 @@ One of the following approaches will be used to handle each main risk:
 - Transfer: Transferring the responsibility of monitoring and controlling a risk to a third party, such as buying an insurance.
 
 ## 2.5 RISK MONITORING, CONTROLLING, AND REPORTING
+
 Throughout the project lifespan, the amount of risk will be measured, managed, and reported. The project team will keep a "Top 10 Risk List" that will be disclosed as part of the project status reporting procedure for this project.
 -------------------------------------------------------------------------------------------------------------------
 # 3 RMP TEMPLATE USED
