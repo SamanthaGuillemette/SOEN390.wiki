@@ -14,6 +14,8 @@ The project manager is responsible for developing and updating the project scope
 The identification of risks is an important part of the project management process. It helps in identifying all the possible risks that could occur during the project. The risk identification will include all the risks of the project.
 
 ## 2.3 RISK ANALYSIS
+In this section, we will identify the risks that are likely to affect the project and assess the possible outcomes.
+Risks that may affect this project include work-breakdown structure (WBS), deliverables and cost and effort assessments of the project.
 
 ## 2.4 RISK RESPONSE PLANNING
 
