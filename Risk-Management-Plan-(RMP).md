@@ -28,7 +28,7 @@ The identification of risks is an important part of the project management proce
 In this section, we will identify the risks that are likely to affect the project and assess the possible outcomes.
 Risks that may affect this project include work-breakdown structure (WBS), deliverables and cost and effort assessments of the project.
 
-### 2.3.1 Qualitative Risk Analysis:
+### 2.3.1 QUALITATIVE RISK ANALYSIS
 1) High Risk: If there is a greater than 70% chance that a risk can happen, it is considered high.
 2) Medium Risk: If there is between 30%-70% chance that a risk can happen, it is considered medium.
 3) Low Risk: If there is less than 30% chance that a risk can happen, it is considered low. 
