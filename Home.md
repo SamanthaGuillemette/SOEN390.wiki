@@ -20,7 +20,7 @@ The list below are tutorials for new comers to the React+JavaScript world.
 | Basic JS                            | A very basic JavaScript refresher tutorial. I suggest do 1.5x speed. Or SKIP if you already know the basics. | [Watch](https://www.youtube.com/watch?v=W6NZfCO5SIk)                                         | Learn it NOW   |
 | [20 min] JavaScript arrow functions | Pretty important concept. This syntax may be un-comfortable to look at but it's very popular.                | [Watch](https://www.youtube.com/watch?v=thXp0_py9X4)                                         | Learn it NOW   |
 | [1.5 min] JavaScript promise        | For those who come from a multi-threaded language or new to JS, watch this                                   | [Watch](https://www.youtube.com/watch?v=RvYYCGs45L4)                                         | Learn it NOW   |
-| [1.5 min] JavaScript modules        | What are those "export" & "import" in JavaScript                                                             | [Watch](https://www.youtube.com/watch?v=qgRUr-YUk1Q)                                         | Learn it LATER   |
+| [1.5 min] JavaScript modules        | What are those "export" & "import" in JavaScript                                                             | [Watch](https://www.youtube.com/watch?v=qgRUr-YUk1Q)                                         | Learn it LATER |
 
 <br />
 
@@ -30,6 +30,9 @@ The list below are tutorials for new comers to the React+JavaScript world.
 | --------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | -------------- |
 | React - What & Why    | Fundamental idea of React in 4 minutes                                                   | [Watch](https://www.youtube.com/watch?v=N3AkSS5hXMA)                                                 | Learn it NOW   |
 | The main React course | This is the shortest modern React course using functional component. Highly recommended! | [Watch](https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1) | Learn it NOW   |
+| Redux concepts        | A very good explanation of Redux terminologies. Just watch the first 18 minutes          | [Watch](https://www.youtube.com/watch?v=3sjMRS1gJys&t=2335s)                                         | Learn it NOW   |
+| Redux thunk           | No video. Required understanding of Redux first. See the diagram only.                   | [Read](https://redux.js.org/tutorials/fundamentals/part-6-async-logic#redux-async-data-flow)         | Learn it LATER |
+| Firebase tutorials    | A complete firebase tutorials - latest Firebase. Use this as a "dictionary".             | [Watch](https://www.youtube.com/watch?v=9zdvmgGsww0&list=PL4cUxeGkcC9jERUGvbudErNCeSZHWUVlb)         | Learn it LATER |
 
 <br />
 
@@ -47,4 +50,5 @@ The list below are tutorials for new comers to the React+JavaScript world.
 <br />
 
 ## Bonus - God level HTML tip - Learn Emmet:
+
 This is a built-in VSCode feature. Enable it & save your time. [Watch](https://www.youtube.com/watch?v=ZtyMdRzvi0w)
