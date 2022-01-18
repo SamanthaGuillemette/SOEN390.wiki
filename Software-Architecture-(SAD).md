@@ -1,5 +1,5 @@
 ## Introduction
-This document provides a high-level overview of the system to-be at the architectural level. The provided diagrams are simple enough to be understood by both business customers, stakeholders, and developers.
+This document provides a high-level overview of the software architecture of the system to-be. The provided diagrams are simple enough to be understood by both business customers, stakeholders, and developers.
 
 ## High-level overview
 The diagram below illustrates how the application communicates with the backend via Redux store (the centralized state management component). In particular, for most of the events that need to manipulate / access some piece of data, the component will first dispatch an action to the local data storage to be processed, then the local data storage will communicate with the database to update information (if some local states are changed). <br /> <br />
