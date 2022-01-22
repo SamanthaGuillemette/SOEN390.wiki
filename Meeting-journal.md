@@ -90,3 +90,35 @@ Welcome to the Meeting minutes page! This page stores general information about 
 - Have some working UI components (code).
 
 ### ===> Next meeting: Saturday Jan 22, 2022 @ 2PM
+
+
+# MEETING 4
+**Date**: Jan 22, 2022
+<br />
+**Meeting time**: 2:00PM
+
+## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
+
+
+## Topic discussed:
+- Regular scrum.
+- What’s left to be done.
+- Codebase walk-through & code organization.
+- MUI grid system for creating layouts.
+- General discussion.
+
+## Plan for next meeting:
+- Work on the UI (code) for Admin app.
+- Finish the UI (wireframe) for Admin app.
+- Prepare the UI for Client app.
+- Finish the basic documentation.
+
+### ===> Next meeting: Tuesday Jan 25, 2022 @ 6:30PM (Or: after the meeting with TA)
