@@ -12,7 +12,7 @@ This page contains all the instructions to run the project successfully.
 => If you see a `package-lock.json` file in the folder, it's a success!
 - Type `npm start` in terminal to start the app.
 - Run `npm test` (when needed) to run all the unit tests in your local computer.
-- Hold `Cmd + c` or `Ctrl + c` to stop the local server running in terminal.
+- Hold `Ctrl + c` to stop the local server running in terminal.
 
 ## Troubleshooting:
 - Check if NodeJS or NPM was installed on your system by typing `node --version` or `npm --version` in your terminal.
