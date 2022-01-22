@@ -61,3 +61,32 @@ Welcome to the Meeting minutes page! This page stores general information about 
 - Assign ourselves to the desired tasks
 
 ### ===> Next meeting: Tuesday Jan 18, 2022 (right after TA meeting)
+
+
+# MEETING 3
+**Date**: Jan 18, 2022
+<br />
+**Meeting time**: 4:15PM
+
+## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
+
+
+## Topic discussed:
+- Regular Scrum / Standup.
+- Who works on what.
+- What needs to be done for the next meeting with TA.
+
+## Plan for next meeting:
+- Complete wireframe for Sprint #1 and Sprint #2.
+- Get most of the documentation done.
+- Have some working UI components (code).
+
+### ===> Next meeting: Saturday Jan 22, 2022 @ 2PM
