@@ -20,7 +20,7 @@ In this second diagram, the App component is the entry point of the application.
 The diagram below provides a complete graphical illustration of all possible interactions of a user with the COVID-19 application system. In this case, the four different users include patients, doctors, health officials and immigration officers.
 
 <br />
-![](file:///Users/Saleha1/Desktop/UseCaseDiagram.png)
+<img src="https://github.com/SamanthaGuillemette/SOEN390/blob/main/wiki_docs/SAD/Use%20case%20diagram.png" width="80%" />
 
 ## Definitions & Acronyms
 - React - a reactive frontend UI library in JavaScript.
