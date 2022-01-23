@@ -19,6 +19,9 @@ In this second diagram, the App component is the entry point of the application.
 ## Use Case Diagram
 The diagram below provides a complete graphical illustration of all possible interactions of a user with the COVID-19 application system. In this case, the four different users include patients, doctors, health officials and immigration officers.
 
+<br />
+![](file:///Users/Saleha1/Desktop/UseCaseDiagram.png)
+
 ## Definitions & Acronyms
 - React - a reactive frontend UI library in JavaScript.
 - Redux - a centralized state management library for web applications.
