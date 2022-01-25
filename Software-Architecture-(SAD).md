@@ -28,7 +28,7 @@ In this second diagram, the App component is the entry point of the application.
 ## Use Case Diagram
    ```diff
    - 1 follow the template SAD example.pdf (iCare System Architecture Design)
-       This overview of use cases is good. You can also add descriptions for each use (cases).
+       This overview of use cases is good and you can keep it. You can also add descriptions for each use (cases) like the template does.
    ```
 The diagram below provides a complete graphical illustration of all possible interactions of a user with the COVID-19 application system. In this case, the four different users include patients, doctors, health officials and immigration officers.
 
