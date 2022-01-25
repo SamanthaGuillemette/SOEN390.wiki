@@ -26,7 +26,7 @@ Some of the "best-selling" features that are packed with Cypress:
 An acceptance test is a formal description of certain behaviors of a system when some conditions have been met. An acceptance test is usually expressed as a scenario statement or a group of statements. Like unit tests, acceptance tests also have a binary result (either passed or failed). A passed acceptance test is the base indicator of a correctly implemented function/feature that met the requirements.
 
 ## Testing procedure:
-### 1. Automated workflow
+### Automated workflow
 Using automated workflow is the best way to save the team's time on testing. Writing tests is often time-consuming, running them on the local machine every time a new function is added (repeatedly) can be tedious. This is the reason why we planned to continuously run tests and deploy code on the remote server. This way our team can save some more time to focusing on development.
 
 Travis CI already comes with every Github project, it takes a minimal setup time in exchange for a full pack of benefits:
@@ -38,7 +38,7 @@ Travis CI already comes with every Github project, it takes a minimal setup time
 - Clean VMs for every build.
 - Mac, Linux, and iOS support.
 
-### 2. Manual workflow
+### Manual workflow
 Having an automated test runner is great. However, there are tests that may still be better tested manually by humans. Verifying the acceptance test cases for each user story would be one of those manual tasks that our team should carry out after completing a feature to ensure that it meets the specification of the software requirements.
 
 ## Bug tracking:
