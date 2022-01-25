@@ -122,3 +122,36 @@ Welcome to the Meeting minutes page! This page stores general information about 
 - Finish the basic documentation.
 
 ### ===> Next meeting: Tuesday Jan 25, 2022 @ 6:30PM (Or: after the meeting with TA)
+
+
+
+# MEETING 5
+**Date**: Jan 25, 2022
+<br />
+**Meeting time**: 4:00PM
+
+## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
+
+
+## Topic discussed:
+- Design consistency (color / mood-board / font-system).
+- Use predefined colors with var() in CSS & use Semantic UI font classes to simplify our work.
+- How the chat system should be implemented.
+- Documentation format.
+- UI wireframe for Admin app & Client app.
+
+## Plan for next meeting:
+- Work on the assigned tasks.
+- Try Docker on the frontend code.
+- Re-evaluating the stories (risk + priority)
+
+
+### ===> Next meeting: Saturday Jan 29, 2022 @ 2:00PM
