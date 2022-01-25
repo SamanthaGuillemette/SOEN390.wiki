@@ -1,3 +1,12 @@
+   ```diff
+   - 1 follow the template SAD example.pdf (iCare System Architecture Design)
+   - 2 according to the course plan: Completeness of Domain Model, Component Diagram (at least)
+   -   An example of Domain Model is the "Figure 1: Content model of an architecture description" in the template. 
+       A more reasonable example of Domain Model is in 14th pages of this resource
+       https://stg-tud.github.io/eise/WS11-EiSE-07-Domain_Modeling.pdf
+   - the component diagram is "Figure 9: iCare components." in the template, which you have added.
+   ```
+
 ## Introduction
 This document provides a high-level overview of the software architecture of the system to-be. The provided diagrams are simple enough to be understood by both business customers, stakeholders, and developers.
 
@@ -17,6 +26,10 @@ In this second diagram, the App component is the entry point of the application.
 <img src="https://github.com/SamanthaGuillemette/SOEN390/blob/main/wiki_docs/SAD/Domain%20model%20diagram.jpg" width="80%" />
 
 ## Use Case Diagram
+   ```diff
+   - 1 follow the template SAD example.pdf (iCare System Architecture Design)
+       This overview of use cases is good. You can also add descriptions for each use (cases).
+   ```
 The diagram below provides a complete graphical illustration of all possible interactions of a user with the COVID-19 application system. In this case, the four different users include patients, doctors, health officials and immigration officers.
 
 <br />
