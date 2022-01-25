@@ -8,6 +8,8 @@ Some of the obvious benefits of using Jest for unit testing are:
 - Ensure code reusability and reliability.
 - Help seamless integration with other modules/components.
 
+Learn more about Jest here: https://jestjs.io/
+
 ## End-to-end testing:
 End-to-end testing is a common methodology used in the software development process to test if an application works well under product-like circumstances and with data that replicates live settings. The goal is to create a realistic experience that follows the steps of a real user scenario. To fully validate the system, testing should not only be performed on the system under test, but also on any other sub-systems that are related.
 
@@ -21,6 +23,8 @@ Some of the "best-selling" features that are packed with Cypress:
 - Network Traffic Control: Control, stub, and test edge cases without involving the server.
 - Screenshots and videos: View screenshots were taken automatically on failure.
 - Cross-browser Testing: Run tests within Firefox or Chrome browsers locally
+
+Learn more about Cypress here: https://www.cypress.io/
 
 ## Acceptance testing:
 An acceptance test is a formal description of certain behaviors of a system when some conditions have been met. An acceptance test is usually expressed as a scenario statement or a group of statements. Like unit tests, acceptance tests also have a binary result (either passed or failed). A passed acceptance test is the base indicator of a correctly implemented function/feature that met the requirements.
@@ -37,6 +41,8 @@ Travis CI already comes with every Github project, it takes a minimal setup time
 - Auto deployments on passing builds.
 - Clean VMs for every build.
 - Mac, Linux, and iOS support.
+
+Learn more about Travis CI here: https://travis-ci.org/
 
 ### Manual workflow
 Having an automated test runner is great. However, there are tests that may still be better tested manually by humans. Verifying the acceptance test cases for each user story would be one of those manual tasks that our team should carry out after completing a feature to ensure that it meets the specification of the software requirements.
