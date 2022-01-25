@@ -20,18 +20,38 @@ Some of the "best-selling" features that are packed with Cypress:
 - Spies, stubs, and clocks: Verify and control the behavior of functions, server responses, or timers.
 - Network Traffic Control: Control, stub, and test edge cases without involving the server.
 - Screenshots and videos: View screenshots were taken automatically on failure.
-- Cross browser Testing: Run tests within Firefox or Chrome browsers locally
+- Cross-browser Testing: Run tests within Firefox or Chrome browsers locally
 
 ## Acceptance testing:
-Manual test
+An acceptance test is a formal description of certain behaviors of a system when some conditions have been met. An acceptance test is usually expressed as a scenario statement or a group of statements. Like unit tests, acceptance tests also have a binary result (either passed or failed). A passed acceptance test is the base indicator of a correctly implemented function/feature that met the requirements.
 
 ## Testing procedure:
 ### 1. Automated workflow
-Using Travis CI
+Using automated workflow is the best way to save the team's time on testing. Writing tests is often time-consuming, running them on the local machine every time a new function is added (repeatedly) can be tedious. This is the reason why we planned to continuously run tests and deploy code on the remote server. This way our team can save some more time to focusing on development.
+
+Travis CI already comes with every Github project, it takes a minimal setup time in exchange for a full pack of benefits:
+- Quick setup.
+- Live build views.
+- Pull request support.
+- Pre-installed database services.
+- Auto deployments on passing builds.
+- Clean VMs for every build.
+- Mac, Linux, and iOS support.
 
 ### 2. Manual workflow
-Verify the acceptance test cases for each user story.
+Having an automated test runner is great. However, there are tests that may still be better tested manually by humans. Verifying the acceptance test cases for each user story would be one of those manual tasks that our team should carry out after completing a feature to ensure that it meets the specification of the software requirements.
 
 ## Bug tracking:
+Defects or bugs are unavoidable in any software project no matter how many test procedures have been carried out. It is very important to classify bugs properly so that the team can deliver the software product to customers in the shortest amount of time without losing effort in fixing unimportant bugs.
+
 ### Classification
+All the defects discovered should be marked with a classification as **urgent** / **non-urgent** / **important** / **not-important** so that the team can easily identify which defect should be worked on first to solve the most prioritized issue at the moment.
+
 ### Bug report
+Each bug report should be created as a task in the project board with a "Bug" label. The description of the bug should follow the format below:
+- Description:
+- Steps to reproduce:
+- Expected behavior:
+- Actual behavior:
+- Note:
+- Probable cause:
