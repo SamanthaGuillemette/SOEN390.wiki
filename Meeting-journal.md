@@ -155,3 +155,33 @@ Welcome to the Meeting minutes page! This page stores general information about 
 
 
 ### ===> Next meeting: Saturday Jan 29, 2022 @ 2:00PM
+
+
+# MEETING 6
+**Date**: Jan 29, 2022
+<br />
+**Meeting time**: 2:00PM
+
+## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
+
+
+## Topic discussed:
+- Regular scrum meeting.
+- Network request issue with the user auth object.
+- Everyone showed their work.
+- General discussion.
+
+## Plan for next meeting:
+- Work on the assigned tasks.
+- Finish the docs for Sprint evaluation
+
+
+### ===> Next meeting: Tuesday Feb 1, 2022 @ 4:00PM
