@@ -48,7 +48,7 @@ One of the following approaches will be used to handle each main risk:
 - Avoid: Avoiding the risk by avoiding the cause of this risk.
 - Mitigate: Mitigating risk by minimizing its impacts on the system.
 - Accept: Accepting the risk - nothing to be done. 
-- Transfer: Transferring the responsibility of monitoring and controlling a risk to a third party, such as buying an insurance.
+- Transfer: Transferring the responsibility of monitoring and controlling a risk to a third party, such as buying insurance.
 
 ## 2.5 RISK MONITORING, CONTROLLING, AND REPORTING
 Throughout the project lifespan, the amount of risk will be measured, managed, and reported. 
