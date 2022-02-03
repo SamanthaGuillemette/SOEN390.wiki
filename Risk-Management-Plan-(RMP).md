@@ -1,20 +1,16 @@
 # Version History
 | Version # | Implemented by | Revision Date | Approved By | Approval Date | Reason |
 | --------- | -------------- | ------------- | ----------- | ------------- | ------ |
-| 1.0 | Laila Alhalabi, Marwa Khalid | 01/17/22 | - | - | Initial Risk Management Plan Draft |
+| 1.0 | Laila Alhalabi, Marwa Khalid | 01/17/22 | Quang Tran | 02/02/2022 | Initial Risk Management Plan Draft |
 
 # 1 INTRODUCTION
 ## 1.1 PURPOSE OF THE RISK MANAGEMENT PLAN
-Risk management is one of the most important aspect of any business. It is a process that is designed to identify and evaluate all possible risks and hazards that can affect an organization. The risk management process involves performing activities such as:
-- Identifying and analyzing risks
-- Assessing the impact of risks on the project 
-- Monitoring and controlling risks throughout the project lifecycle.
-The Risk Management Plan should be updated at each stage of the project life-cycle.
+Risk management is one of the most important aspects of any business as it has a direct effect on a project’s objectives. The RMP is a process designed to identify and evaluate all possible risks and hazards that can affect the COVID-19 Tracker application. The process involves performing activities such as: identifying and analyzing risks, assessing the impact of risks as well as monitoring and controlling risks throughout the project lifecycle. The Risk Management Plan (RMP) will be updated at each stage of the project lifecycle.
 -------------------------------------------------------------------------------------------------------------------
 # 2 RISK MANAGEMENT PROCEDURE
 
 ## 2.1 PROCESS
-The project manager is responsible for developing and updating the project scope and schedule; communicating with stakeholders; maintaining the project in a manner that ensures a high-quality product in a timely manner. Nonetheless, it is important to identify all the risks that could possibly happen in the project so that they can be avoided. 
+The project manager will serve as the Risk Manager within this project, with responsibilities such as developing and updating the project scope and schedule, communicating with stakeholders, and maintaining the project in a manner that ensures a high-quality product in a timely manner. Nonetheless, it is important to identify all the risks that could possibly happen in the project so that they can be avoided. The following sections will identify the steps for accomplishing risk management.
 
 ## 2.2 RISK IDENTIFICATION
 The identification of risks is an important part of the project management process. It helps in identifying all the possible risks that could occur during the project. The risk identification will include all the risks of the project.
