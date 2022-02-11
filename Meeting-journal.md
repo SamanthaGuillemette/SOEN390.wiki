@@ -211,4 +211,4 @@ Welcome to the Meeting minutes page! This page stores general information about 
 - Discuss work for Sprint 2
 
 
-### ===> Next meeting: Tuesday Feb 12, 2022 @ 4:00PM
+### ===> Next meeting: Saturday Feb 12, 2022 @ 4:00PM
