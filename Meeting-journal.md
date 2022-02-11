@@ -185,3 +185,30 @@ Welcome to the Meeting minutes page! This page stores general information about 
 
 
 ### ===> Next meeting: Tuesday Feb 1, 2022 @ 4:00PM
+
+
+# MEETING 7
+**Date**: Feb 1, 2022
+<br />
+**Meeting time**: 4:00PM
+
+## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
+
+
+## Topic discussed:
+- Regular scrum meeting.
+- Everyone showed their work.
+
+## Plan for next meeting:
+- Discuss work for Sprint 2
+
+
+### ===> Next meeting: Tuesday Feb 12, 2022 @ 4:00PM
