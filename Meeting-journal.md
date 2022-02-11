@@ -208,7 +208,8 @@ Welcome to the Meeting minutes page! This page stores general information about 
 - Everyone showed their work.
 
 ## Plan for next meeting:
-- Discuss work for Sprint 2
+- Discuss work for Sprint 2.
+- Include more unit tests in our project.
 
 
 ### ===> Next meeting: Saturday Feb 12, 2022 @ 4:00PM
