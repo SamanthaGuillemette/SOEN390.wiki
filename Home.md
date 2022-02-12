@@ -32,7 +32,8 @@ The list below are tutorials for new comers to the React+JavaScript world.
 | The main React course | This is the shortest modern React course using functional component. Highly recommended! | [Watch](https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1) | Learn it NOW   |
 | Redux concepts        | A very good explanation of Redux terminologies. Just watch the first 18 minutes          | [Watch](https://www.youtube.com/watch?v=3sjMRS1gJys&t=2335s)                                         | Learn it NOW   |
 | Redux thunk           | No video. Required understanding of Redux first. See the diagram only.                   | [Read](https://redux.js.org/tutorials/fundamentals/part-6-async-logic#redux-async-data-flow)         | Learn it LATER |
-| Firebase tutorials    | A complete firebase tutorials - latest Firebase. Use this as a "dictionary".             | [Watch](https://www.youtube.com/watch?v=9zdvmgGsww0&list=PL4cUxeGkcC9jERUGvbudErNCeSZHWUVlb)         | Learn it LATER |
+| Firebase tutorials    | A complete firebase tutorials - latest Firebase. Use this as a "dictionary".             | [Watch](https://www.youtube.com/watch?v=9zdvmgGsww0&list=PL4cUxeGkcC9jERUGvbudErNCeSZHWUVlb)         | Learn it NOW |
+| React Unit testing    | A short tutorial on how to use React Testing Library & Jest.                             | [Watch](https://www.youtube.com/watch?v=ML5egqL3YFE)                                                 | Learn it NOW   |
 
 <br />
 
