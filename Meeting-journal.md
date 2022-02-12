@@ -213,3 +213,36 @@ Welcome to the Meeting minutes page! This page stores general information about 
 
 
 ### ===> Next meeting: Saturday Feb 12, 2022 @ 4:00PM
+
+# MEETING 8
+**Date**: Feb 12, 2022
+<br />
+**Meeting time**: 4:15PM
+
+## Attendees:
+- Mohammad Ali Zahir
+- Saleha Tariq
+- Laila Alhalabi
+- Samantha Guillemette
+- Tushar Raval
+- Quang Tran
+- Marwa Khalid
+- Steven Markandu
+- Hoda Nourbakhsh
+
+
+## Topic discussed:
+- Regular scrum meeting.
+- Look at what’s left from Sprint 1.
+- Discuss work for Sprint 2.
+- Include unit tests in our project.
+- Integrate with a CI tool.
+
+
+## Plan for next meeting:
+- Work on the Client app frontend.
+- Work on tasks that have higher priority.
+- Prepare UI for Sprint 3.
+
+
+### ===> Next meeting: Tuesday Feb 15, 2022 (After meeting with TA)
