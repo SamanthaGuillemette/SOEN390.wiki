@@ -249,6 +249,6 @@ Welcome to the Meeting minutes page! This page stores general information about 
 
 
 <br/>
-DISCONTINUED DUE TO OVERWHELMED AMOUNT OF WORK FROM OTHER COURSE 🤯
+DISCONTINUED DUE TO OVERWHELMED AMOUNT OF WORK FROM OTHER COURSES 🤯
 <br/>
 Meeting time & info will be now discussed directly in #General group chat.
