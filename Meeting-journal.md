@@ -246,3 +246,7 @@ Welcome to the Meeting minutes page! This page stores general information about 
 
 
 ### ===> Next meeting: Tuesday Feb 15, 2022 (After meeting with TA)
+
+
+DISCONTINUED DUE TO OVERWHELMED AMOUNT OF WORK FROM OTHER COURSE 🤯
+Meeting time & info will be now discussed directly in #General group chat.
